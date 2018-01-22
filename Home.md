@@ -1,0 +1,1 @@
+Accessing an EEPROM from Raspi (raspberry pi zero w in my case) started with 24LCxx Types.
